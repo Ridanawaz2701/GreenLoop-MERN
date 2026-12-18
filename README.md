@@ -191,13 +191,13 @@ screenshots/           the images used above (+ the scripts that created them)
 index.html             tiny redirect so the Assignment 1 GitHub Pages link keeps working
 ```
 
-| Stage | Folder | Git tag | Where to see it |
+| Stage | Folder | Original repository / tag | Where to see it |
 |---|---|---|---|
-| Assignment 1 | `assignment-1-static/` | `assignment-1` | Live: https://ridanawaz2701.github.io/GreenLoop/ (redirects to `assignment-1-static/`) |
-| Assignment 2 | `assignment-2-php/` | `assignment-2` | its README and screenshots (PHP + SQLite) |
-| Assignment 3 | `client/`, `server/` | `assignment-3` | this README |
+| Assignment 1 | `assignment-1-static/` | original repo `Ridanawaz2701/GreenLoop` | Live: https://ridanawaz2701.github.io/GreenLoop/ (the original repository keeps serving it) |
+| Assignment 2 | `assignment-2-php/` | original repo `Ridanawaz2701/GreenLoop-PHP` | its README and screenshots (PHP + SQLite) |
+| Assignment 3 | `client/`, `server/` | tag `assignment-3` | this README |
 
-The exact commands to create the tags and commits are in **[docs/GITHUB_STAGES.md](docs/GITHUB_STAGES.md)**; a 5-minute demo script is in **[docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)**.
+The stages are also kept in their own earlier repositories (above). A 5-minute demo script is in **[docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)**.
 
 ### GitHub evidence (Assignment 1 repository)
 
@@ -205,7 +205,6 @@ The exact commands to create the tags and commits are in **[docs/GITHUB_STAGES.m
 |---|---|
 | ![Repository](screenshots/30-github-repo-assignment1.png) **30. The `GreenLoop` repository** with the Assignment 1 commits and its GitHub Pages deployment. | ![Contributors](screenshots/31-github-contributors.png) **31. Commit history** (contributors graph) of the Assignment 1 stage. |
 
-> After pushing Assignment 2 and 3, add a screenshot of `git log --oneline --decorate` (or the repository's *Tags* page) showing `assignment-1`, `assignment-2` and `assignment-3`.
 
 ## Where each marking criterion is covered
 
